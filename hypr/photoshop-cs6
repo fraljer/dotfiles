@@ -1,0 +1,7 @@
+#!/bin/bash
+
+WINEPREFIX="/home/caleb/pscs6"
+
+PHOTOSHOP_EXE="/home/caleb/adobeshop cs6/PhotoshopPortablePhotoshopCS6Portable.exe"
+
+env WINEPREFIX="$WINEPREFIX" wine "$PHOTOSHOP_EXE"

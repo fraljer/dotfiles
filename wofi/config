@@ -1,0 +1,4 @@
+[wofi]
+theme = ~/.config/wofi/conf.css
+drun-match-method = substring
+show-icons = true
