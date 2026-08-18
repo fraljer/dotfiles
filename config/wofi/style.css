@@ -1,0 +1,150 @@
+@define-color rosewater  #a8b87a;
+@define-color flamingo   #9aad6e;
+@define-color pink       #b8c98a;
+@define-color mauve      #8faa5e;
+@define-color red        #c97856;
+@define-color maroon     #b87a5a;
+@define-color peach      #d4a96a;
+@define-color yellow     #d4c87a;
+@define-color green      #9cb080;
+@define-color teal       #7aaa8f;
+@define-color sky        #7ab0a8;
+@define-color sapphire   #6a9e8f;
+@define-color blue       #7a9e8a;
+@define-color lavender   #9aaa8a;
+@define-color text       #f1f0e4;
+@define-color subtext1   #d4d0c0;
+@define-color subtext0   #b8b49a;
+@define-color overlay2   #8a8a6a;
+@define-color overlay1   #747458;
+@define-color overlay0   #606048;
+@define-color surface2   #585b3a;
+@define-color surface1   #4a4e30;
+@define-color surface0   #3e4228;
+@define-color base       #3e3f29;
+@define-color mantle     #333420;
+@define-color crust      #282918;
+@define-color fGreen      #627857;
+
+* {
+    font-family: "0xProto Nerd Font", monospace;
+    font-size: 14px;
+}
+
+/* Window */
+window {
+    margin: 0px;
+    padding: 10px;
+    border: 0.16em solid @fGreen;
+    border-radius: 0.1em;
+    background-color: @base;
+    animation: slideIn 0.5s ease-in-out both;
+}
+
+/* Slide In */
+@keyframes slideIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Inner Box */
+#inner-box {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    background-color: @base;
+    animation: expand 0.5s ease-in-out both;
+}
+
+/* Fade In */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes expand {
+    0% {
+        min-width: 0;
+        opacity: 0;
+    }
+    100% {
+        min-width: 60px;
+        opacity: 1;
+    }
+}
+
+/* Outer Box */
+#outer-box {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    background-color: @base;
+}
+
+/* Scroll */
+#scroll {
+    margin: 0px;
+    padding: 10px;
+    border: none;
+    background-color: @base;
+}
+
+/* Input */
+#input {
+    margin: 5px 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 0.1em;
+    color: @text;
+    background-color: @base;
+    animation: fadeIn 0.5s ease-in-out both;
+}
+
+#input image {
+    border: none;
+    color: @blue;
+}
+
+#input * {
+    outline: 4px solid @red!important;
+}
+
+/* Text */
+#text {
+    margin: 5px;
+    border: none;
+    color: @text;
+    animation: fadeIn 0.5s ease-in-out both;
+}
+
+#entry {
+    background-color: @base;
+}
+
+#entry arrow {
+    border: none;
+    color: @lavender;
+}
+
+/* Selected Entry */
+#entry:selected {
+    border: 0.11em solid @lavender;
+}
+
+#entry:selected #text {
+    color: @mauve;
+}
+
+#entry:drop(active) {
+    background-color: @lavender!important;
+}
